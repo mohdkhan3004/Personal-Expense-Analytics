@@ -1,0 +1,37 @@
+Date,Category,Description,Amount,Payment Method
+2026-12-03,Food,Groceries,1250,UPI
+2026-12-05,Transport,Metro card,450,UPI
+2026-12-08,Bills,Mobile recharge,299,UPI
+2026-12-12,Shopping,Notebook and stationery,780,Debit Card
+2026-12-16,Food,Dinner,640,Cash
+2026-12-20,Entertainment,Movie tickets,520,UPI
+2027-01-02,Food,Groceries,1420,UPI
+2027-01-04,Transport,Cab ride,380,UPI
+2027-01-09,Education,Course materials,1600,Debit Card
+2027-01-13,Bills,Internet bill,799,UPI
+2027-01-18,Shopping,Clothing,2100,Credit Card
+2027-01-24,Food,Cafe,460,Cash
+2027-02-01,Food,Groceries,1350,UPI
+2027-02-05,Travel,Weekend trip,3200,Debit Card
+2027-02-08,Transport,Bus pass,500,Cash
+2027-02-11,Health,Pharmacy,680,UPI
+2027-02-15,Entertainment,Streaming subscription,499,Credit Card
+2027-02-22,Shopping,Accessories,950,UPI
+2027-03-02,Bills,Electricity bill,1450,UPI
+2027-03-06,Food,Groceries,1580,UPI
+2027-03-10,Transport,Fuel,1200,Debit Card
+2027-03-14,Education,Online learning,999,Credit Card
+2027-03-19,Food,Lunch,520,Cash
+2027-03-25,Shopping,Household items,1340,UPI
+2027-04-03,Food,Groceries,1620,UPI
+2027-04-07,Bills,Water bill,350,UPI
+2027-04-12,Travel,Train ticket,1850,Debit Card
+2027-04-16,Health,Doctor visit,700,UPI
+2027-04-20,Entertainment,Concert,1500,Credit Card
+2027-04-27,Transport,Metro card,450,UPI
+2027-05-02,Food,Groceries,1750,UPI
+2027-05-05,Shopping,Footwear,2400,Debit Card
+2027-05-09,Bills,Internet bill,799,UPI
+2027-05-13,Transport,Cab ride,420,UPI
+2027-05-18,Education,Books,1250,Cash
+2027-05-24,Food,Restaurant,850,Credit Card
